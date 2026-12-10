@@ -1,15 +1,48 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.Arrays;
+
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        System.out.println("Задача 1.");
+        int[] weights = new int[3];
+        weights[0] = 1;
+        weights[1] = 2;
+        weights[2] = 3;
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        double[] parts = {1.57, 7.654, 9.986};
+
+        int[] summerMonth = {6, 7, 8};
+
+        System.out.println("Задача 2.");
+        System.out.println(Arrays.toString(weights));
+        System.out.println(Arrays.toString(parts));
+        System.out.println(Arrays.toString(summerMonth));
+
+        System.out.println("Задача 3.");
+        int weightOne = weights[0];
+        int weightTwo = weights[1];
+        int weightThree = weights[2];
+        System.out.println(weights[2] + ", " + weights[1] + ", " + weights[0]);
+
+        double partOne = parts[0];
+        double partTwo = parts[1];
+        double partThree = parts[2];
+        System.out.println(parts[2] + ", " + parts[1] + ", " + parts[0]);
+
+        int monthOne = summerMonth[0];
+        int monthTwo = summerMonth[1];
+        int monthThree = summerMonth[2];
+        System.out.println(summerMonth[2] + ", " + summerMonth[1] + ", " + summerMonth[0]);
+
+        System.out.println("Задача 4.");
+        //int[] weights = new int[3];
+        //        weights[0] = 1;
+        //        weights[1] = 2;
+        //        weights[2] = 3;
+        for (int index = 0; index < weights.length; index++) {
+            if (weights[index] % 2 != 0) {
+                weights[index]++;
+            }
+        }
+        System.out.println(Arrays.toString(weights));
         }
     }
-}
